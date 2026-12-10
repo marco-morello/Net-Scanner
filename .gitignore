@@ -1,0 +1,36 @@
+# Virtuelle Umgebungen
+.venv/
+venv/
+env/
+ENV/
+
+# Python-Caches & Paket-Artefakte
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# PyInstaller-Builds, Binaries & Verknüpfungen
+build/
+dist/
+*.spec
+*.exe
+*.lnk
+
+# Lokale Scan-Exporte & Logs
+*.json
+*.log
+!tests/**/*.json
+
+# IDE- & Betriebssystem-Dateien
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
